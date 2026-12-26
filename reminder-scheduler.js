@@ -101,6 +101,3 @@ async function runOnce() {
 if (process.argv.includes('--once')) runOnce();
 
 module.exports = { startScheduler, runReminderCycle };
-
-  checkUpcomingInvoices 
-};
